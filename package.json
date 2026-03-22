@@ -1,0 +1,21 @@
+{
+  "name": "las-mallas-seguridad",
+  "version": "1.0.0",
+  "description": "Sitio web profesional para empresa de mallas de seguridad para niños y mascotas",
+  "author": "Las Mallas de Seguridad",
+  "license": "MIT",
+  "type": "website",
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (Vanilla)"
+  ],
+  "features": [
+    "Responsive Design",
+    "Contact Form",
+    "Gallery",
+    "Mobile Menu",
+    "Smooth Scrolling",
+    "SEO Friendly"
+  ]
+}

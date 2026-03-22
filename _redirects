@@ -1,0 +1,6 @@
+# Redirect for form submissions
+/formulario-enviado /gracias.html 200
+/index.html /gracias.html 200
+
+# Handle all other routes
+/* /index.html 200
